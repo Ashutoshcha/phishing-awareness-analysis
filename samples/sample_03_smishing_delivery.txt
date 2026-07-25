@@ -1,0 +1,7 @@
+SMS from: +91-XXXXX-11223
+
+Your parcel from BlueDart could not be delivered due to incomplete address.
+Update your address within 24 hrs or parcel will be returned:
+bluedart-track.delivery-update.info/IN29938
+
+Reply STOP to opt out.
